@@ -15,7 +15,7 @@
 <a href="https://leetcode.com/u/mehtaamit53/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 <a href="https://codolio.com/profile/LooperTrooper"><img src="https://img.shields.io/badge/Codolio-E36002?style=for-the-badge&logo=open-collective&logoColor=white" alt="Codolio" /></a>
 <a href="https://www.tensortonic.com/profile/mehtaamit53"><img src="https://img.shields.io/badge/TensorTonic-6D28D9?style=for-the-badge&logoColor=white" alt="TensorTonic" /></a>
-<a href="https://github.com/Mehta-Amit-Codes?tab=followers"><img src="https://img.shields.io/github/followers/Mehta-Amit-Codes?style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
+<a href="https://www.interviewbit.com/profile/amit-mehta/"><img src="https://img.shields.io/badge/InterviewBit-0066FF?style=for-the-badge&logoColor=white" alt="InterviewBit" /></a>
 
 </div>
 
